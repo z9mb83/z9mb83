@@ -291,9 +291,6 @@ Fine‑tuned **Llama‑3.1‑8B** (Unsloth + QLoRA) that converts any story summ
 
 <img src="https://streak-stats.demolab.com/?user=z9mb83&theme=midnight-purple&hide_border=true&background=0d1117&ring=ff00ff&fire=00ffff&currStreakLabel=c9d1d9" alt="streak" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=z9mb83&theme=dracula&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="trophies" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=z9mb83&theme=react-dark&hide_border=true&bg_color=0d1117&color=00ffff&line=ff00ff&point=c9d1d9" alt="activity graph" width="100%" />
 
 </div>
 
