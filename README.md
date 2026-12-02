@@ -268,6 +268,20 @@ Fine‑tuned **Llama‑3.1‑8B** (Unsloth + QLoRA) that converts any story summ
 
 ---
 
+## 🕹 // CONTRIBUTION_ARCADE
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/z9mb83/z9mb83/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/z9mb83/z9mb83/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/z9mb83/z9mb83/output/pacman-contribution-graph-dark.svg" width="100%">
+</picture>
+
+</div>
+
+---
+
 ## 📊 // SYSTEM_STATS
 
 <div align="center">
