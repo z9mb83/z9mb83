@@ -309,10 +309,10 @@ Fine‑tuned **Llama‑3.1‑8B** (Unsloth + QLoRA) that converts any story summ
 > STATUS: OPEN_TO_COLLABS
 ```
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ffff&labelColor=0d1117&color=00ffff)](https://www.linkedin.com/in/aryanp070704140505/)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-0d1117?style=for-the-badge&logo=instagram&logoColor=ff00ff&labelColor=0d1117&color=ff00ff)](https://www.instagram.com/aryan.poonia.7.7.4/)
-[![Gmail](https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=00ffff&labelColor=0d1117&color=00ffff)](mailto:aryansingh070704@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=ff00ff&labelColor=0d1117&color=ff00ff)](https://github.com/z9mb83)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-00ffff?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzBkMTExNyIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEyIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTJ6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6Ii8%2BPC9zdmc%2B&logoColor=0d1117&labelColor=00ffff&color=00ffff)](https://www.linkedin.com/in/aryanp070704140505/)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-ff00ff?style=for-the-badge&logo=instagram&logoColor=0d1117&labelColor=ff00ff&color=ff00ff)](https://www.instagram.com/aryan.poonia.7.7.4/)
+[![Email](https://img.shields.io/badge/EMAIL-00ffff?style=for-the-badge&logo=gmail&logoColor=0d1117&labelColor=00ffff&color=00ffff)](mailto:aryansingh070704@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-ff00ff?style=for-the-badge&logo=github&logoColor=0d1117&labelColor=ff00ff&color=ff00ff)](https://github.com/z9mb83)
 
 > **OPEN TO COLLABS, AUTOMATION WORK & FEEDBACK.**  
 > Best way to reach me: email, LinkedIn DM, or open an issue on any repo.
