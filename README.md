@@ -386,8 +386,9 @@ Single‑page **AI companion chat** with three distinct personas, Grok → Gemin
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=z9mb83&show_icons=true&count_private=true&include_all_commits=true&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff00ff&text_color=c9d1d9" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=z9mb83&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=00ffff&text_color=c9d1d9" alt="top languages" />
+<img height="170" src="https://raw.githubusercontent.com/z9mb83/z9mb83/stats/profile-summary-card-output/github_dark/3-stats.svg" alt="stats" />
+<img height="170" src="https://raw.githubusercontent.com/z9mb83/z9mb83/stats/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="repos per language" />
+<img height="170" src="https://raw.githubusercontent.com/z9mb83/z9mb83/stats/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="most commit language" />
 
 <img src="https://streak-stats.demolab.com/?user=z9mb83&theme=midnight-purple&hide_border=true&background=0d1117&ring=ff00ff&fire=00ffff&currStreakLabel=c9d1d9" alt="streak" />
 
