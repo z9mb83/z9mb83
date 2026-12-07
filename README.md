@@ -17,8 +17,13 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=z9mb83&color=ff00ff&style=flat-square&label=VIEWS)
 ![Followers](https://img.shields.io/github/followers/z9mb83?style=flat-square&color=00ffff&labelColor=0d1117)
-![Repos](https://img.shields.io/badge/REPOS-14-ff00ff?style=flat-square&labelColor=0d1117)
+![Public repos](https://img.shields.io/badge/PUBLIC_REPOS-17-ff00ff?style=flat-square&labelColor=0d1117)
+![Private repos](https://img.shields.io/badge/PRIVATE_REPOS-7-7c3aed?style=flat-square&labelColor=0d1117&logo=lock&logoColor=white)
 ![Stars](https://img.shields.io/github/stars/z9mb83?style=flat-square&color=00ffff&labelColor=0d1117&label=STARS)
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/%E2%96%B6_VISIT_MY_PORTFOLIO-z9mb83.github.io%2Fportfolio-00ffff?style=for-the-badge&labelColor=ff00ff)](https://z9mb83.github.io/portfolio/)
 
 </div>
 
@@ -40,6 +45,9 @@ Full‑stack developer building small, polished tools in **JavaScript, TypeScrip
 <summary><b>🎧 &nbsp;WHAT_I'M_BUILDING</b></summary>
 <br/>
 
+- 🧠 **INTELLIQ** 🔒 — evidence‑first AI business‑intelligence OS: data hub, hybrid RAG over documents, safe SQL analytics and a LangGraph analyst agent ([showcase](https://github.com/z9mb83/intelliq-showcase) · [live](https://intelliq-kohl.vercel.app))
+- 🛰 **Multi‑brand outreach control center** 🔒 — one Google Sheet runs cold email + WhatsApp for five brands
+- 📸 **Instagram auto‑reply** 🔒 — our own Instagram comment‑to‑DM tool with a follow check, on Meta's official API
 - 🎫 **task-tracker** — role‑based ticketing system for small teams on Google Sheets + Apps Script, with timed tickets, attendance and a Vercel dashboard
 - 📨 **unified-communication-automation** — cold email + WhatsApp outreach across five brands from one Google Sheet, with AI‑drafted emails and a Next.js control centre
 - 🔍 **OCR** — Apps Script pipeline that reads phone numbers from classified‑ad images via OpenAI vision and sends DLT‑compliant bulk SMS through Telinfy
@@ -48,7 +56,9 @@ Full‑stack developer building small, polished tools in **JavaScript, TypeScrip
 - 🚗 **Lane-Detection** — end‑to‑end PyTorch U‑Net lane segmentation with video / webcam inference and polynomial post‑processing
 - 💘 **VINCERA** — compatibility‑first dating platform with ID + selfie verification, AI matching and privacy‑first architecture
 - 🎬 **GODFATHER** — fine‑tuned Llama‑3.1‑8B that converts any story summary into a Hollywood‑format screenplay
+- 🪘 **Folk music generator** 🔒 — Haryanvi folk ragni generator in the browser (Tone.js)
 - 🎵 Smaller experiments: **music-bay**, **beat-pro**, **2048**
+- 🌐 **portfolio** — my site: [z9mb83.github.io/portfolio](https://z9mb83.github.io/portfolio/)
 
 </details>
 
@@ -129,6 +139,25 @@ Full‑stack developer building small, polished tools in **JavaScript, TypeScrip
 ## 🚀 // FLAGSHIP_PROJECTS
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### 🧠 INTELLIQ — Intelligent Business Intelligence OS &nbsp;![Private](https://img.shields.io/badge/source-private-7c3aed?style=flat-square&labelColor=0d1117)
+
+An **evidence‑first AI BI platform**: upload data and documents, ask questions in plain language, get answers that cite their sources.
+
+- 📥 Data Hub: CSV/XLSX ingestion, multi‑tenant workspaces with Postgres RLS
+- 📚 Hybrid RAG: pgvector + full‑text search fused with RRF, verified citations
+- 🧮 SQL intelligence: semantic layer, strict query plans, AST‑allowlisted read‑only SQL
+- 🕸 LangGraph analyst agent: supervisor routing, verification, resumable runs
+- 📏 Benchmarked: RAG, SQL (80 questions) and routing (113 questions) evals
+
+`Next.js` · `TypeScript` · `Supabase` · `pgvector` · `LangGraph` · `Cloudflare Workers AI` · `Vercel`
+
+[![Showcase](https://img.shields.io/badge/showcase-0d1117?style=for-the-badge&logo=github)](https://github.com/z9mb83/intelliq-showcase) [![Live](https://img.shields.io/badge/live_app-ff00ff?style=for-the-badge&logo=vercel&logoColor=white)](https://intelliq-kohl.vercel.app)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -268,6 +297,77 @@ Fine‑tuned **Llama‑3.1‑8B** (Unsloth + QLoRA) that converts any story summ
 
 ---
 
+## 📦 // MORE_PUBLIC_REPOS
+
+| Repo | What it is | Stack |
+|:--|:--|:--|
+| [**automation-dashboard**](https://github.com/z9mb83/automation-dashboard) | Live, password‑protected, read‑only dashboard for the Automation Control Center: per‑brand email / WhatsApp / SMS sending, analytics, costs and an inbox ([live](https://automation-dashboard-pi-ten.vercel.app)) | `JavaScript` · `Vercel` · `Apps Script` |
+| [**multibrand-comms-platform**](https://github.com/z9mb83/multibrand-comms-platform) | Monorepo for multi‑brand Email, WhatsApp and SMS outreach: sender routing, Excel bulk import, unified inbox, follow‑ups and master reports | `Next.js` · `FastAPI` · `PostgreSQL` · `Cloud Run` |
+| [**Caption**](https://github.com/z9mb83/Caption) | Apps Script that writes and repairs matrimonial profile ads and Instagram captions from sheet rows, with AI checks for gender, ages and placeholders | `Apps Script` · `OpenAI` · `Gemini` · `Claude` |
+| [**intelliq-showcase**](https://github.com/z9mb83/intelliq-showcase) | Public showcase and architecture docs for INTELLIQ (source private) | `Docs` |
+| [**portfolio**](https://github.com/z9mb83/portfolio) | My portfolio site ([live](https://z9mb83.github.io/portfolio/)) | `HTML` · `CSS` · `JavaScript` |
+
+---
+
+## 🔒 // PRIVATE_REPOS
+
+> Source code is private. Happy to give a walkthrough — reach out below.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛰 Multi‑brand outreach control center
+
+One Google Sheet runs **cold email + WhatsApp** for five brands: AI‑drafted Gmail sends from a Cloud Run job, Meta‑approved WhatsApp templates, per‑brand limits, a Do‑Not‑Contact list and a live dashboard feed.
+
+`Python` · `Apps Script` · `Cloud Run` · `OpenAI` · `WhatsApp Cloud API`
+
+</td>
+<td width="50%" valign="top">
+
+### 📸 Instagram comment‑to‑DM
+
+Instagram **comment‑to‑DM** with a follow check: keyword comments get a public reply and a DM, and the final link is sent only after a verified follow. Official Meta API only, one Vercel function and a Google Sheet.
+
+`JavaScript` · `Instagram Graph API` · `Vercel` · `Apps Script`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🪘 Haryanvi folk music generator
+
+AI‑style **Haryanvi Ragni generator** that composes 2–7 minute folk tracks in the browser: harmonium, dholak, matka and chimta, with four traditional moods and a waveform player.
+
+`Next.js` · `TypeScript` · `Tone.js` · `Tailwind` · `shadcn/ui`
+
+</td>
+<td width="50%" valign="top">
+
+### 💬 AI companion chat
+
+Single‑page **AI companion chat** with three distinct personas, Grok → Gemini automatic fallback, local chat memory and a glassmorphism UI.
+
+`HTML` · `Tailwind` · `JavaScript` · `Grok` · `Gemini`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 📚 Learning
+
+- 🗺 My structured 2026 AI/ML + GenAI engineer roadmap and progress log
+- 🐍 Python fundamentals for ML work
+
+</td>
+</tr>
+</table>
+
+---
+
 ## 🕹 // CONTRIBUTION_ARCADE
 
 <div align="center">
@@ -286,7 +386,7 @@ Fine‑tuned **Llama‑3.1‑8B** (Unsloth + QLoRA) that converts any story summ
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=z9mb83&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff00ff&text_color=c9d1d9" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=z9mb83&show_icons=true&count_private=true&include_all_commits=true&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff00ff&text_color=c9d1d9" alt="stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=z9mb83&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=00ffff&text_color=c9d1d9" alt="top languages" />
 
 <img src="https://streak-stats.demolab.com/?user=z9mb83&theme=midnight-purple&hide_border=true&background=0d1117&ring=ff00ff&fire=00ffff&currStreakLabel=c9d1d9" alt="streak" />
@@ -302,10 +402,11 @@ Fine‑tuned **Llama‑3.1‑8B** (Unsloth + QLoRA) that converts any story summ
 
 ```
 > ESTABLISHING_UPLINK...
-> CHANNELS_AVAILABLE: 4
+> CHANNELS_AVAILABLE: 5
 > STATUS: OPEN_TO_COLLABS
 ```
 
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ff00ff?style=for-the-badge&logo=googlechrome&logoColor=0d1117&labelColor=ff00ff&color=ff00ff)](https://z9mb83.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-00ffff?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzBkMTExNyIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEyIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTJ6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6Ii8%2BPC9zdmc%2B&logoColor=0d1117&labelColor=00ffff&color=00ffff)](https://www.linkedin.com/in/aryanp070704140505/)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-ff00ff?style=for-the-badge&logo=instagram&logoColor=0d1117&labelColor=ff00ff&color=ff00ff)](https://www.instagram.com/aryan.poonia.7.7.4/)
 [![Email](https://img.shields.io/badge/EMAIL-00ffff?style=for-the-badge&logo=gmail&logoColor=0d1117&labelColor=00ffff&color=00ffff)](mailto:aryansingh070704@gmail.com)
