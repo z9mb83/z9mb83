@@ -6,7 +6,9 @@ on:
   workflow_dispatch:          # run it manually from the Actions tab
   push:
     branches: [main]
-    paths: [.github/workflows/stats-cards.yml]
+    paths:
+      - .github/workflows/stats-cards.yml
+      - .github/scripts/stats-cards.mjs
 
 permissions:
   contents: write
@@ -18,12 +20,32 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: stats
-      - uses: vn7n24fzkq/github-profile-summary-cards@release
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          path: main
+
+      - uses: actions/checkout@v4
         with:
-          USERNAME: ${{ github.repository_owner }}
-          BRANCH_NAME: stats
-          THEME: github_dark
-          TIME_ZONE: Asia/Kolkata
+          ref: stats
+          path: stats
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # STATS_TOKEN: a personal token that can read your private repos (read-only).
+      # Without it the cards show public data only.
+      - name: Build cards
+        env:
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STATS_USER: ${{ github.repository_owner }}
+        run: node main/.github/scripts/stats-cards.mjs stats/cards
+
+      - name: Push cards to the stats branch
+        working-directory: stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cards
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update stats cards"
+          git push
