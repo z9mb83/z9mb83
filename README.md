@@ -386,8 +386,20 @@ Single‑page **AI companion chat** with three distinct personas, Grok → Gemin
 
 <div align="center">
 
-<img height="180" src="https://raw.githubusercontent.com/z9mb83/z9mb83/stats/cards/stats.svg" alt="stats" />
-<img height="180" src="https://raw.githubusercontent.com/z9mb83/z9mb83/stats/cards/languages.svg" alt="top languages" />
+**// TOTALS** &nbsp;<sub>(public + private, counted Dec 2026)</sub>  
+![REPOS](https://img.shields.io/badge/REPOS-24-ff00ff?style=for-the-badge&labelColor=0d1117)
+![PUBLIC](https://img.shields.io/badge/PUBLIC-17-00ffff?style=for-the-badge&labelColor=0d1117)
+![PRIVATE](https://img.shields.io/badge/PRIVATE-7-7c3aed?style=for-the-badge&labelColor=0d1117)
+![COMMITS](https://img.shields.io/badge/COMMITS-692-ff00ff?style=for-the-badge&labelColor=0d1117)
+
+**// TOP_LANGUAGES** &nbsp;<sub>(by code size, all repos)</sub>  
+![TypeScript](https://img.shields.io/badge/TypeScript-33.1%25-3178C6?style=for-the-badge&labelColor=0d1117)
+![JavaScript](https://img.shields.io/badge/JavaScript-23.7%25-F7DF1E?style=for-the-badge&labelColor=0d1117)
+![Python](https://img.shields.io/badge/Python-21.9%25-3776AB?style=for-the-badge&labelColor=0d1117)
+![HTML](https://img.shields.io/badge/HTML-16.8%25-E34F26?style=for-the-badge&labelColor=0d1117)
+![CSS](https://img.shields.io/badge/CSS-2.2%25-663399?style=for-the-badge&labelColor=0d1117)
+![Shell](https://img.shields.io/badge/Shell-1.3%25-89e051?style=for-the-badge&labelColor=0d1117)
+
 
 <img src="https://streak-stats.demolab.com/?user=z9mb83&theme=midnight-purple&hide_border=true&background=0d1117&ring=ff00ff&fire=00ffff&currStreakLabel=c9d1d9" alt="streak" />
 
