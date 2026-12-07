@@ -386,9 +386,8 @@ Single‑page **AI companion chat** with three distinct personas, Grok → Gemin
 
 <div align="center">
 
-<img height="170" src="https://raw.githubusercontent.com/z9mb83/z9mb83/stats/profile-summary-card-output/github_dark/3-stats.svg" alt="stats" />
-<img height="170" src="https://raw.githubusercontent.com/z9mb83/z9mb83/stats/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="repos per language" />
-<img height="170" src="https://raw.githubusercontent.com/z9mb83/z9mb83/stats/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="most commit language" />
+<img height="180" src="https://raw.githubusercontent.com/z9mb83/z9mb83/stats/cards/stats.svg" alt="stats" />
+<img height="180" src="https://raw.githubusercontent.com/z9mb83/z9mb83/stats/cards/languages.svg" alt="top languages" />
 
 <img src="https://streak-stats.demolab.com/?user=z9mb83&theme=midnight-purple&hide_border=true&background=0d1117&ring=ff00ff&fire=00ffff&currStreakLabel=c9d1d9" alt="streak" />
 
