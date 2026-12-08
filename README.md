@@ -17,8 +17,8 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=z9mb83&color=ff00ff&style=flat-square&label=VIEWS)
 ![Followers](https://img.shields.io/github/followers/z9mb83?style=flat-square&color=00ffff&labelColor=0d1117)
-![Public repos](https://img.shields.io/badge/PUBLIC_REPOS-13-ff00ff?style=flat-square&labelColor=0d1117)
-![Private repos](https://img.shields.io/badge/PRIVATE_REPOS-11-7c3aed?style=flat-square&labelColor=0d1117&logo=lock&logoColor=white)
+![Public repos](https://img.shields.io/badge/PUBLIC_REPOS-11-ff00ff?style=flat-square&labelColor=0d1117)
+![Private repos](https://img.shields.io/badge/PRIVATE_REPOS-13-7c3aed?style=flat-square&labelColor=0d1117&logo=lock&logoColor=white)
 ![Stars](https://img.shields.io/github/stars/z9mb83?style=flat-square&color=00ffff&labelColor=0d1117&label=STARS)
 
 <br/>
@@ -49,7 +49,8 @@ Full‑stack developer building small, polished tools in **JavaScript, TypeScrip
 - 🛰 **Automation Control Centre** 🔒 — cold email + WhatsApp outreach for five brands, with AI‑drafted emails, a Next.js dashboard and a move from Sheets to Supabase ([dashboard](https://automation-dashboard-pi-ten.vercel.app))
 - 🔍 **Ad OCR → SMS pipeline** 🔒 — reads phone numbers from classified‑ad images with OpenAI vision and sends DLT‑compliant SMS through Telinfy
 - 📸 **Instagram auto‑reply** 🔒 — our own Instagram comment‑to‑DM tool with a follow check, on Meta's official API
-- 🎫 **task-tracker** — role‑based ticketing system for small teams on Google Sheets + Apps Script, with timed tickets, attendance and a Vercel dashboard
+- 🎫 **Task tracker** 🔒 — role‑based ticketing system for small teams on Google Sheets + Apps Script, with timed tickets, attendance and a Vercel dashboard ([live](https://task-tracker-five-taupe.vercel.app))
+- ✍️ **Ad & caption generator** 🔒 — writes and repairs matrimonial profile ads and Instagram captions from sheet rows, with checked AI output
 - 🤖 **unlikeall** — combined **Selenium** automation: a Flask API for remote browser control + a generic human‑like browser‑automation framework
 - 🏗 **INDUS** — prompt‑based AI architectural planning system that turns natural‑language descriptions into optimised, regulation‑aware floor plans
 - 🚗 **Lane-Detection** — end‑to‑end PyTorch U‑Net lane segmentation with video / webcam inference and polynomial post‑processing
@@ -160,7 +161,7 @@ An **evidence‑first AI BI platform**: upload data and documents, ask questions
 <tr>
 <td width="50%" valign="top">
 
-### 🎫 task-tracker
+### 🎫 Task tracker &nbsp;![Private](https://img.shields.io/badge/source-private-7c3aed?style=flat-square&labelColor=0d1117)
 
 Role‑based ticketing for small teams on **Google Sheets + Apps Script**, with a **Vercel** dashboard.
 
@@ -171,7 +172,7 @@ Role‑based ticketing for small teams on **Google Sheets + Apps Script**, with 
 
 `Apps Script` · `Google Sheets` · `Vercel` · `JavaScript`
 
-[![Repo](https://img.shields.io/badge/repo-0d1117?style=for-the-badge&logo=github)](https://github.com/z9mb83/task-tracker) [![Live](https://img.shields.io/badge/live_dashboard-ff00ff?style=for-the-badge&logo=vercel&logoColor=white)](https://task-tracker-five-taupe.vercel.app)
+[![Live](https://img.shields.io/badge/live_dashboard-ff00ff?style=for-the-badge&logo=vercel&logoColor=white)](https://task-tracker-five-taupe.vercel.app)
 
 </td>
 <td width="50%" valign="top">
@@ -298,7 +299,6 @@ Fine‑tuned **Llama‑3.1‑8B** (Unsloth + QLoRA) that converts any story summ
 
 | Repo | What it is | Stack |
 |:--|:--|:--|
-| [**Caption**](https://github.com/z9mb83/Caption) | Apps Script that writes and repairs matrimonial profile ads and Instagram captions from sheet rows, with AI checks for gender, ages and placeholders | `Apps Script` · `OpenAI` · `Gemini` · `Claude` |
 | [**intelliq-showcase**](https://github.com/z9mb83/intelliq-showcase) | Public showcase and architecture docs for INTELLIQ (source private) | `Docs` |
 | [**portfolio**](https://github.com/z9mb83/portfolio) | My portfolio site ([live](https://z9mb83.github.io/portfolio/)) | `HTML` · `CSS` · `JavaScript` |
 
@@ -372,6 +372,42 @@ Instagram **comment‑to‑DM** with a follow check: keyword comments get a publ
 <tr>
 <td width="50%" valign="top">
 
+### 🎫 Task tracker — how it works
+
+```text
+ admin / task manager / employee
+   → Vercel dashboard (role sign‑in)
+   → Apps Script API (shared secret)
+   → Google Sheets: tickets, staff, attendance
+ ticket timers 30 / 45 / 60 min
+ → email approval → done or reopened
+ selfie + location check‑in → CSV reports
+```
+
+`Apps Script` · `Google Sheets` · `Vercel`
+
+</td>
+<td width="50%" valign="top">
+
+### ✍️ Ad & caption generator — how it works
+
+```text
+ profile row in a Google Sheet
+   → code builds the fixed 13‑point ad
+     and the Instagram caption layout
+   → AI (OpenAI, Gemini or Claude) writes
+     only the short personal lines
+   → checks: gender, ages, placeholders
+   → ad, caption + 18 hashtags, QA notes
+```
+
+`Apps Script` · `OpenAI` · `Gemini` · `Claude`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🪘 Haryanvi folk music generator
 
 AI‑style **Haryanvi Ragni generator** that composes 2–7 minute folk tracks in the browser: harmonium, dholak, matka and chimta, with four traditional moods and a waveform player.
@@ -423,8 +459,8 @@ Single‑page **AI companion chat** with three distinct personas, Grok → Gemin
 
 **// TOTALS** &nbsp;<sub>(public + private, counted Dec 2026)</sub>  
 ![REPOS](https://img.shields.io/badge/REPOS-24-ff00ff?style=for-the-badge&labelColor=0d1117)
-![PUBLIC](https://img.shields.io/badge/PUBLIC-13-00ffff?style=for-the-badge&labelColor=0d1117)
-![PRIVATE](https://img.shields.io/badge/PRIVATE-11-7c3aed?style=for-the-badge&labelColor=0d1117)
+![PUBLIC](https://img.shields.io/badge/PUBLIC-11-00ffff?style=for-the-badge&labelColor=0d1117)
+![PRIVATE](https://img.shields.io/badge/PRIVATE-13-7c3aed?style=for-the-badge&labelColor=0d1117)
 ![COMMITS](https://img.shields.io/badge/COMMITS-692-ff00ff?style=for-the-badge&labelColor=0d1117)
 
 **// TOP_LANGUAGES** &nbsp;<sub>(by code size, all repos)</sub>  
