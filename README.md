@@ -17,7 +17,7 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=z9mb83&color=ff00ff&style=flat-square&label=VIEWS)
 ![Followers](https://img.shields.io/github/followers/z9mb83?style=flat-square&color=00ffff&labelColor=0d1117)
-![Public repos](https://img.shields.io/badge/PUBLIC_REPOS-15-ff00ff?style=flat-square&labelColor=0d1117)
+![Public repos](https://img.shields.io/badge/PUBLIC_REPOS-16-ff00ff?style=flat-square&labelColor=0d1117)
 ![Private repos](https://img.shields.io/badge/PRIVATE_REPOS-13-7c3aed?style=flat-square&labelColor=0d1117&logo=lock&logoColor=white)
 ![Stars](https://img.shields.io/github/stars/z9mb83?style=flat-square&color=00ffff&labelColor=0d1117&label=STARS)
 
@@ -48,7 +48,7 @@ Full‑stack developer building small, polished tools in **JavaScript, TypeScrip
 - 🧠 **INTELLIQ** 🔒 — evidence‑first AI business‑intelligence OS: data hub, hybrid RAG over documents, safe SQL analytics and a LangGraph analyst agent ([showcase](https://github.com/z9mb83/intelliq-showcase) · [live](https://intelliq-kohl.vercel.app))
 - 🛰 **Automation Control Centre** 🔒 — cold email + WhatsApp outreach for five brands, with AI‑drafted emails, a Next.js dashboard and a move from Sheets to Supabase ([dashboard](https://automation-dashboard-pi-ten.vercel.app))
 - 🔍 **Ad OCR → SMS pipeline** 🔒 — reads phone numbers from classified‑ad images with OpenAI vision and sends DLT‑compliant SMS through Telinfy
-- 📸 **Instagram auto‑reply** 🔒 — our own Instagram comment‑to‑DM tool with a follow check, on Meta's official API
+- 📸 **Instagram auto‑reply** 🔒 — our own Instagram comment‑to‑DM tool with a follow check, on Meta's official API ([showcase](https://github.com/z9mb83/instagram-comment-to-dm-showcase))
 - 🎫 **Task tracker** 🔒 — role‑based ticketing system for small teams on Google Sheets + Apps Script, with timed tickets, attendance and a Vercel dashboard ([live](https://task-tracker-five-taupe.vercel.app))
 - ✍️ **Ad & caption generator** 🔒 — writes and repairs matrimonial profile ads and Instagram captions from sheet rows, with checked AI output
 - 🤖 **unlikeall** — combined **Selenium** automation: a Flask API for remote browser control + a generic human‑like browser‑automation framework
@@ -305,6 +305,7 @@ Fine‑tuned **Llama‑3.1‑8B** (Unsloth + QLoRA) that converts any story summ
 | [**ad-ocr-sms-showcase**](https://github.com/z9mb83/ad-ocr-sms-showcase) | How the ad OCR to DLT SMS pipeline works (source private) | `Docs` |
 | [**task-tracker-showcase**](https://github.com/z9mb83/task-tracker-showcase) | How the task tracker works, with the live link (source private) | `Docs` |
 | [**caption-generator-showcase**](https://github.com/z9mb83/caption-generator-showcase) | How the ad and caption generator works (source private) | `Docs` |
+| [**instagram-comment-to-dm-showcase**](https://github.com/z9mb83/instagram-comment-to-dm-showcase) | How the Instagram comment-to-DM bot works (source private) | `Docs` |
 | [**intelliq-showcase**](https://github.com/z9mb83/intelliq-showcase) | Public showcase and architecture docs for INTELLIQ (source private) | `Docs` |
 | [**portfolio**](https://github.com/z9mb83/portfolio) | My portfolio site ([live](https://z9mb83.github.io/portfolio/)) | `HTML` · `CSS` · `JavaScript` |
 
@@ -374,6 +375,8 @@ Cold outreach for **five brands** (matrimony, marketing, staffing, real estate, 
 Instagram **comment‑to‑DM** with a follow check: keyword comments get a public reply and a DM, and the final link is sent only after a verified follow. Official Meta API only, one Vercel function and a Google Sheet.
 
 `JavaScript` · `Instagram Graph API` · `Vercel` · `Apps Script`
+
+[![Showcase](https://img.shields.io/badge/showcase-0d1117?style=flat-square&logo=github)](https://github.com/z9mb83/instagram-comment-to-dm-showcase)
 
 </td>
 </tr>
@@ -470,8 +473,8 @@ Single‑page **AI companion chat** with three distinct personas, Grok → Gemin
 <div align="center">
 
 **// TOTALS** &nbsp;<sub>(public + private, counted Dec 2026)</sub>  
-![REPOS](https://img.shields.io/badge/REPOS-28-ff00ff?style=for-the-badge&labelColor=0d1117)
-![PUBLIC](https://img.shields.io/badge/PUBLIC-15-00ffff?style=for-the-badge&labelColor=0d1117)
+![REPOS](https://img.shields.io/badge/REPOS-29-ff00ff?style=for-the-badge&labelColor=0d1117)
+![PUBLIC](https://img.shields.io/badge/PUBLIC-16-00ffff?style=for-the-badge&labelColor=0d1117)
 ![PRIVATE](https://img.shields.io/badge/PRIVATE-13-7c3aed?style=for-the-badge&labelColor=0d1117)
 ![COMMITS](https://img.shields.io/badge/COMMITS-692-ff00ff?style=for-the-badge&labelColor=0d1117)
 
