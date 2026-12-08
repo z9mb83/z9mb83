@@ -17,8 +17,8 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=z9mb83&color=ff00ff&style=flat-square&label=VIEWS)
 ![Followers](https://img.shields.io/github/followers/z9mb83?style=flat-square&color=00ffff&labelColor=0d1117)
-![Public repos](https://img.shields.io/badge/PUBLIC_REPOS-17-ff00ff?style=flat-square&labelColor=0d1117)
-![Private repos](https://img.shields.io/badge/PRIVATE_REPOS-7-7c3aed?style=flat-square&labelColor=0d1117&logo=lock&logoColor=white)
+![Public repos](https://img.shields.io/badge/PUBLIC_REPOS-13-ff00ff?style=flat-square&labelColor=0d1117)
+![Private repos](https://img.shields.io/badge/PRIVATE_REPOS-11-7c3aed?style=flat-square&labelColor=0d1117&logo=lock&logoColor=white)
 ![Stars](https://img.shields.io/github/stars/z9mb83?style=flat-square&color=00ffff&labelColor=0d1117&label=STARS)
 
 <br/>
@@ -46,11 +46,10 @@ Full‑stack developer building small, polished tools in **JavaScript, TypeScrip
 <br/>
 
 - 🧠 **INTELLIQ** 🔒 — evidence‑first AI business‑intelligence OS: data hub, hybrid RAG over documents, safe SQL analytics and a LangGraph analyst agent ([showcase](https://github.com/z9mb83/intelliq-showcase) · [live](https://intelliq-kohl.vercel.app))
-- 🛰 **Multi‑brand outreach control center** 🔒 — one Google Sheet runs cold email + WhatsApp for five brands
+- 🛰 **Automation Control Centre** 🔒 — cold email + WhatsApp outreach for five brands, with AI‑drafted emails, a Next.js dashboard and a move from Sheets to Supabase ([dashboard](https://automation-dashboard-pi-ten.vercel.app))
+- 🔍 **Ad OCR → SMS pipeline** 🔒 — reads phone numbers from classified‑ad images with OpenAI vision and sends DLT‑compliant SMS through Telinfy
 - 📸 **Instagram auto‑reply** 🔒 — our own Instagram comment‑to‑DM tool with a follow check, on Meta's official API
 - 🎫 **task-tracker** — role‑based ticketing system for small teams on Google Sheets + Apps Script, with timed tickets, attendance and a Vercel dashboard
-- 📨 **unified-communication-automation** — cold email + WhatsApp outreach across five brands from one Google Sheet, with AI‑drafted emails and a Next.js control centre
-- 🔍 **OCR** — Apps Script pipeline that reads phone numbers from classified‑ad images via OpenAI vision and sends DLT‑compliant bulk SMS through Telinfy
 - 🤖 **unlikeall** — combined **Selenium** automation: a Flask API for remote browser control + a generic human‑like browser‑automation framework
 - 🏗 **INDUS** — prompt‑based AI architectural planning system that turns natural‑language descriptions into optimised, regulation‑aware floor plans
 - 🚗 **Lane-Detection** — end‑to‑end PyTorch U‑Net lane segmentation with video / webcam inference and polynomial post‑processing
@@ -177,18 +176,18 @@ Role‑based ticketing for small teams on **Google Sheets + Apps Script**, with 
 </td>
 <td width="50%" valign="top">
 
-### 📨 unified-communication-automation
+### 📨 Automation Control Centre &nbsp;![Private](https://img.shields.io/badge/source-private-7c3aed?style=flat-square&labelColor=0d1117)
 
-One Google Sheet drives cold email + WhatsApp for **five brands** (SB · 99M · 99S · PE · SC).
+Cold email + WhatsApp outreach for **five brands**, run by staff from one dashboard.
 
-- 🤖 AI‑drafted emails via Gmail, per‑mailbox limits
-- 💬 WhatsApp templates with consent & STOP handling
-- 📈 Reply tracking, bounce handling, scheduled reports
-- 📊 Next.js dashboard with charts, costs & inbox
+- 🤖 AI‑drafted emails sent from rotating Gmail senders, with per‑mailbox limits
+- 💬 Meta‑approved WhatsApp templates, consent & STOP handling, 2,000 per brand per day
+- 📥 Upload a CSV/XLSX, press **Send next 30**, watch results and replies in a shared inbox
+- 🗄 Leads moving from Google Sheets to Supabase so the dashboard stays fast
 
-`Next.js` · `Python` · `Cloud Run` · `OpenAI` · `Apps Script`
+`Next.js` · `Python` · `Cloud Run` · `OpenAI` · `Apps Script` · `Supabase`
 
-[![Repo](https://img.shields.io/badge/repo-0d1117?style=for-the-badge&logo=github)](https://github.com/z9mb83/unified-communication-automation) [![Dashboard](https://img.shields.io/badge/dashboard_login-ff00ff?style=for-the-badge&logo=vercel&logoColor=white)](https://automation-dashboard-pi-ten.vercel.app)
+[![Dashboard](https://img.shields.io/badge/dashboard_login-ff00ff?style=for-the-badge&logo=vercel&logoColor=white)](https://automation-dashboard-pi-ten.vercel.app)
 
 </td>
 </tr>
@@ -220,13 +219,11 @@ My central **web‑automation** repo: a **Flask API for remote browser control**
 <tr>
 <td width="50%" valign="top">
 
-### 🔍 OCR
+### 🔍 Ad OCR → SMS &nbsp;![Private](https://img.shields.io/badge/source-private-7c3aed?style=flat-square&labelColor=0d1117)
 
-Turns classified‑ad images into clean contact lists and sends **DLT‑compliant bulk SMS** via Telinfy. Dry‑run by default, 9 AM–9 PM IST window, DND / invalid‑number skip.
+Turns classified‑ad images into clean contact lists and sends **DLT‑compliant bulk SMS** via Telinfy. Dry‑run by default, 9 AM–9 PM IST window, DND / invalid‑number skip. Walkthrough in [private projects](#--private_repos).
 
 `Apps Script` · `OpenAI Vision` · `Google Drive` · `Telinfy`
-
-[![Repo](https://img.shields.io/badge/repo-0d1117?style=flat-square&logo=github)](https://github.com/z9mb83/OCR)
 
 </td>
 <td width="50%" valign="top">
@@ -301,8 +298,6 @@ Fine‑tuned **Llama‑3.1‑8B** (Unsloth + QLoRA) that converts any story summ
 
 | Repo | What it is | Stack |
 |:--|:--|:--|
-| [**automation-dashboard**](https://github.com/z9mb83/automation-dashboard) | Live, password‑protected, read‑only dashboard for the Automation Control Center: per‑brand email / WhatsApp / SMS sending, analytics, costs and an inbox ([live](https://automation-dashboard-pi-ten.vercel.app)) | `JavaScript` · `Vercel` · `Apps Script` |
-| [**multibrand-comms-platform**](https://github.com/z9mb83/multibrand-comms-platform) | Monorepo for multi‑brand Email, WhatsApp and SMS outreach: sender routing, Excel bulk import, unified inbox, follow‑ups and master reports | `Next.js` · `FastAPI` · `PostgreSQL` · `Cloud Run` |
 | [**Caption**](https://github.com/z9mb83/Caption) | Apps Script that writes and repairs matrimonial profile ads and Instagram captions from sheet rows, with AI checks for gender, ages and placeholders | `Apps Script` · `OpenAI` · `Gemini` · `Claude` |
 | [**intelliq-showcase**](https://github.com/z9mb83/intelliq-showcase) | Public showcase and architecture docs for INTELLIQ (source private) | `Docs` |
 | [**portfolio**](https://github.com/z9mb83/portfolio) | My portfolio site ([live](https://z9mb83.github.io/portfolio/)) | `HTML` · `CSS` · `JavaScript` |
@@ -315,13 +310,53 @@ Fine‑tuned **Llama‑3.1‑8B** (Unsloth + QLoRA) that converts any story summ
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🛰 Automation Control Centre — how it works
+
+Cold outreach for **five brands** (matrimony, marketing, staffing, real estate, business brokerage), split into one small tool per channel so each can be repaired alone.
+
+```text
+ staff ──► Next.js dashboard (Vercel, owner / admin / viewer logins)
+             │  upload CSV/XLSX · Send next 30 · inbox · reports & costs
+             ▼
+        Apps Script web app (JSON API, access key) ◄──► lead store
+             │                                         Google Sheets → Supabase (Postgres)
+   ┌─────────┴─────────────────┬─────────────────────────┐
+   ▼                           ▼                         ▼
+ EMAIL                       WHATSAPP                  SMS
+ Cloud Run job, every 5 min  Meta Cloud API templates  Telinfy, fed by the
+ OpenAI drafts → approval    sent from Apps Script     Ad OCR pipeline below
+ → rotating Gmail senders    replies via webhook
+```
+
+- 🧮 **Limits & safety:** per‑brand, per‑channel daily caps; Do‑Not‑Contact list; a STOP reply blocks the number; dedupe on the last 10 digits of a phone
+- ⚡ **Scale:** ~74k WhatsApp leads on one brand; buffered sheet writes and cached reports keep calls under Apps Script's time limits
+- 🗄 **Now:** a staged, switchable move of the lead data to Supabase (copy → keep in sync → dashboard reads → database as master), with a fallback to the sheet on any error
+- 🧭 **History:** started as a bigger FastAPI + Next.js + Postgres monorepo design, then rebuilt on free tiers (Apps Script, Vercel Hobby, Cloud Run) because the business wanted zero running cost
+
+`Next.js` · `Python` · `Apps Script` · `Cloud Run` · `OpenAI` · `WhatsApp Cloud API` · `Supabase`
+
+[![Dashboard](https://img.shields.io/badge/dashboard_login-ff00ff?style=for-the-badge&logo=vercel&logoColor=white)](https://automation-dashboard-pi-ten.vercel.app)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-### 🛰 Multi‑brand outreach control center
+### 🔍 Ad OCR → SMS — how it works
 
-One Google Sheet runs **cold email + WhatsApp** for five brands: AI‑drafted Gmail sends from a Cloud Run job, Meta‑approved WhatsApp templates, per‑brand limits, a Do‑Not‑Contact list and a live dashboard feed.
+```text
+ newspaper ad images (Drive)
+   → OpenAI vision reads each ad
+   → phone numbers cleaned & deduped
+   → Sheet: DND / invalid / already‑texted skipped
+   → Telinfy SMS (DLT templates), 100 every 30 min,
+     only 9 AM – 9 PM, dry‑run by default
+   → numbers handed to WhatsApp outreach
+```
 
-`Python` · `Apps Script` · `Cloud Run` · `OpenAI` · `WhatsApp Cloud API`
+`Apps Script` · `OpenAI Vision` · `Telinfy`
 
 </td>
 <td width="50%" valign="top">
@@ -388,8 +423,8 @@ Single‑page **AI companion chat** with three distinct personas, Grok → Gemin
 
 **// TOTALS** &nbsp;<sub>(public + private, counted Dec 2026)</sub>  
 ![REPOS](https://img.shields.io/badge/REPOS-24-ff00ff?style=for-the-badge&labelColor=0d1117)
-![PUBLIC](https://img.shields.io/badge/PUBLIC-17-00ffff?style=for-the-badge&labelColor=0d1117)
-![PRIVATE](https://img.shields.io/badge/PRIVATE-7-7c3aed?style=for-the-badge&labelColor=0d1117)
+![PUBLIC](https://img.shields.io/badge/PUBLIC-13-00ffff?style=for-the-badge&labelColor=0d1117)
+![PRIVATE](https://img.shields.io/badge/PRIVATE-11-7c3aed?style=for-the-badge&labelColor=0d1117)
 ![COMMITS](https://img.shields.io/badge/COMMITS-692-ff00ff?style=for-the-badge&labelColor=0d1117)
 
 **// TOP_LANGUAGES** &nbsp;<sub>(by code size, all repos)</sub>  
