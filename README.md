@@ -52,7 +52,7 @@ Full‑stack developer building small, polished tools in **JavaScript, TypeScrip
 - 🎫 **Task tracker** 🔒 — role‑based ticketing system for small teams on Google Sheets + Apps Script, with timed tickets, attendance and a Vercel dashboard ([live](https://task-tracker-five-taupe.vercel.app))
 - ✍️ **Ad & caption generator** 🔒 — writes and repairs matrimonial profile ads and Instagram captions from sheet rows, with checked AI output
 - 🤖 **unlikeall** — combined **Selenium** automation: a Flask API for remote browser control + a generic human‑like browser‑automation framework
-- 🏗 **INDUS** — prompt‑based AI architectural planning system that turns natural‑language descriptions into optimised, regulation‑aware floor plans ([live](https://indus-seven.vercel.app))
+- 🏗 **INDUS** — describe it and INDUS designs it: homes, builder developments and restaurants, with LangGraph agents, RAG over planning norms and a 3D view ([live](https://indus-seven.vercel.app))
 - 🚗 **Lane-Detection** — end‑to‑end PyTorch U‑Net lane segmentation with video / webcam inference and polynomial post‑processing
 - 💘 **VINCERA** — compatibility‑first dating platform with ID + selfie verification, AI matching and privacy‑first architecture
 - 🎬 **GODFATHER** — fine‑tuned Llama‑3.1‑8B that converts any story summary into a Hollywood‑format screenplay
@@ -233,9 +233,14 @@ Turns classified‑ad images into clean contact lists and sends **DLT‑complian
 
 ### 🏗 INDUS
 
-**Prompt‑Based AI Architectural Planning System** — natural‑language floor‑plan generation with constraint solving, graph‑based room adjacency and optional Vastu intelligence.
+**Homes, developments and restaurants, designed by description.** LangGraph agents and RAG over Indian planning norms turn a plain‑English brief into constraints, and a deterministic solver lays it out.
 
-`Next.js` · `TypeScript` · `AI Planning` · `Spatial Optimisation`
+- 🏠 **Residential:** furnished floor plans, three scored variants, chat to refine, Vastu‑aware
+- 🏢 **Commercial:** builder projects with towers, flats and shops in a 3D site build
+- 🍽 **Hospitality:** restaurant and café layouts with kitchen‑flow rules, equipment, seating and parking
+- 📐 CAD export and 3D view; works on free models, with a rule‑based fallback
+
+`Next.js` · `TypeScript` · `LangGraph` · `RAG` · `Groq` · `Spatial Optimisation`
 
 [![Repo](https://img.shields.io/badge/repo-0d1117?style=flat-square&logo=github)](https://github.com/z9mb83/INDUS) [![Live](https://img.shields.io/badge/live_app-ff00ff?style=flat-square&logo=vercel&logoColor=white)](https://indus-seven.vercel.app)
 
