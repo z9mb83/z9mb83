@@ -76,7 +76,7 @@ Five brands share one inbox for email and WhatsApp replies. Staff can review dra
 <!-- stats:start -->
 **17 public repositories** · Top languages by code size, excluding forks
 
-![TypeScript 44.7%, HTML 41.1%, Python 8.0%, Jupyter Notebook 2.3%, CSS 2.0%](assets/languages.svg)
+![TypeScript 44.6%, HTML 41.0%, Python 8.2%, Jupyter Notebook 2.3%, CSS 2.0%](assets/languages.svg)
 <!-- stats:end -->
 
 ## 🕹 Contribution arcade
