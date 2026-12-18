@@ -1,18 +1,85 @@
-![Aryan • z9mb83 • AI, full stack and automation](assets/skyline.svg)
+<!--
+  CYBERPUNK PROFILE README – z9mb83
+  Palette: #0d1117 (void) · #ff00ff (magenta) · #00ffff (cyan) · #7c3aed (violet)
+-->
 
-# Hi, I’m Aryan
+<div align="center">
 
-I build **AI applications and automation tools** in Python and TypeScript. Right now I’m working on making business answers traceable in **INTELLIQ** and turning design briefs into floor plans in **INDUS**.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:ff00ff&height=230&section=header&text=z9mb83&fontColor=00ffff&fontSize=84&fontAlignY=35&desc=BUILDING%20THINGS%20THAT%20FEEL%20GOOD%20TO%20USE&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="cyberpunk header" />
+
+<a href="https://github.com/z9mb83">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFFF&center=true&vCenter=true&width=620&lines=SYSTEM+ONLINE%3A+full-stack+developer;JavaScript+%7C+TypeScript+%7C+Python;Selenium+%7C+Web+Automation+%7C+AI;Bots%2C+tools+%26+clean+UI;DARK+MODE+IS+THE+ONLY+MODE" alt="typing" />
+</a>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00ff,50:7c3aed,100:00ffff&height=3&section=header" width="70%" alt="neon line" />
+
+<br/>
+
+![Profile views](https://komarev.com/ghpvc/?username=z9mb83&color=ff00ff&style=flat-square&label=VIEWS)
+![Followers](https://img.shields.io/github/followers/z9mb83?style=flat-square&color=00ffff&labelColor=0d1117)
+![Stars](https://img.shields.io/github/stars/z9mb83?style=flat-square&color=00ffff&labelColor=0d1117&label=STARS)
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/%E2%96%B6_VISIT_MY_PORTFOLIO-z9mb83.github.io%2Fportfolio-00ffff?style=for-the-badge&labelColor=ff00ff)](https://z9mb83.github.io/portfolio/) [![Resume](https://img.shields.io/badge/Resume-7c3aed?style=for-the-badge)](RESUME.md)
+
+</div>
+
+---
+
+## ⚡ // ABOUT_ME
+
+> 🖱 **Click any card to expand.**
+
+<details open>
+<summary><b>👋 &nbsp;WHO_I_AM</b></summary>
+<br/>
+
+I’m **Aryan**. I build **AI applications and automation tools** in Python and TypeScript. Right now I’m working on making business answers traceable in **INTELLIQ** and turning design briefs into floor plans in **INDUS**.
 
 Open to **AI and automation roles, consulting and full-stack projects**.
 
-[Portfolio](https://z9mb83.github.io/portfolio/) · [Résumé](RESUME.md) · [LinkedIn](https://www.linkedin.com/in/aryanp070704140505/) · [Email](mailto:aryansingh070704@gmail.com)
+</details>
 
-## ⚡ Featured projects
+<details>
+<summary><b>🎧 &nbsp;WHAT_I'M_BUILDING</b></summary>
 
-### 01 / INTELLIQ
+- 🧠 [INTELLIQ](https://intelliq-kohl.vercel.app/) · Ask questions and trace each answer to a spreadsheet row or document passage.
+- 🏗 [INDUS](https://indus-seven.vercel.app/) · Compare floor plans for homes, developments and restaurants.
+- 🛰 [Automation Control Centre](NOTES.md#outreach) · Manage email and WhatsApp replies across five brands.
 
-**Live · Private source**　 Next.js · LangGraph · PostgreSQL · pgvector
+</details>
+
+<details>
+<summary><b>🧰 &nbsp;HOW_I_WORK</b></summary>
+<br/>
+
+| | |
+|:--|:--|
+| **Languages** | JavaScript · TypeScript · Python |
+| **Style** | Automate the boring parts, ship small, keep the UI clean |
+| **Love** | Dark themes · keyboard shortcuts · tiny details · headless browsers |
+| **Always learning** | New frameworks · audio on the web · AI‑assisted tooling · CV / ML |
+
+</details>
+
+<details>
+<summary><b>🎯 &nbsp;CURRENTLY</b></summary>
+
+**Learning roadmap** · Python for ML → U-Net lane segmentation → evaluating retrieval and agent routing on unseen questions.
+
+</details>
+
+---
+
+## 🚀 // FLAGSHIP_PROJECTS
+
+<table>
+<tr><td valign="top">
+
+### 🧠 INTELLIQ
+
+![Live · Private source](https://img.shields.io/badge/LIVE-private_source-7c3aed?style=flat-square)　 Next.js · LangGraph · PostgreSQL · pgvector
 
 Ask a question about a spreadsheet or document and check the answer against the original rows or passages.
 
@@ -22,9 +89,15 @@ On internal evaluation sets, INTELLIQ produced **57 exact answers out of 60** nu
 
 [Try INTELLIQ](https://intelliq-kohl.vercel.app/) · [Architecture](https://github.com/z9mb83/intelliq-showcase#how-it-works) · [Evaluation details](https://github.com/z9mb83/intelliq-showcase#how-it-is-measured)
 
-### 02 / INDUS
+</td></tr>
+</table>
 
-**Live · Public code**　 TypeScript · Next.js · LangGraph · Groq
+<table>
+<tr><td valign="top">
+
+### 🏗 INDUS
+
+![Live · Public code](https://img.shields.io/badge/LIVE-public_code-00ffff?style=flat-square)　 TypeScript · Next.js · LangGraph · Groq
 
 Describe a home, development or restaurant. INDUS turns the brief into spatial constraints, generates layouts and explains how each option scores.
 
@@ -32,9 +105,15 @@ Describe a home, development or restaurant. INDUS turns the brief into spatial c
 
 [Design a space](https://indus-seven.vercel.app/) · [Source](https://github.com/z9mb83/INDUS) · [How the solver works](https://github.com/z9mb83/INDUS#how-it-works)
 
-### 03 / Automation Control Centre
+</td></tr>
+</table>
 
-**Staff login · Private source**　 Python · Next.js · Cloud Run · Apps Script
+<table>
+<tr><td valign="top">
+
+### 📨 Automation Control Centre
+
+![Staff login · Private source](https://img.shields.io/badge/STAFF_LOGIN-private_source-7c3aed?style=flat-square)　 Python · Next.js · Cloud Run · Apps Script
 
 Five brands share one inbox for email and WhatsApp replies. Staff can review drafts, send approved batches and track costs. The system checks opt-outs and channel limits before sending.
 
@@ -42,7 +121,12 @@ Five brands share one inbox for email and WhatsApp replies. Staff can review dra
 
 [Public walkthrough](NOTES.md#outreach) · [Architecture](https://github.com/z9mb83/outreach-control-centre-showcase#how-it-works) · [Staff sign-in](https://automation-dashboard-pi-ten.vercel.app/)
 
-## 🧪 More projects
+</td></tr>
+</table>
+
+---
+
+## 🧪 // OTHER_PROJECTS
 
 <details>
 <summary><b>Computer vision, language models and team tools</b></summary>
@@ -63,23 +147,58 @@ Five brands share one inbox for email and WhatsApp replies. Staff can review dra
 
 </details>
 
-## 🛠 Stack and learning
+---
 
-- **Applications** · TypeScript, JavaScript, React, Next.js, Node.js, Flask
-- **AI and data** · Python, PyTorch, LangGraph, Supabase, pgvector
-- **Automation** · Selenium, Playwright, Puppeteer, Apps Script, Cloud Run
+## 🛠 // STACK
 
-**Learning roadmap** · Python for ML → U-Net lane segmentation → evaluating retrieval and agent routing on unseen questions.
+<div align="center">
 
-## 📊 Public repositories
+**// CORE_LANGUAGES**
 
-<!-- stats:start -->
-**17 public repositories** · Top languages by code size, excluding forks
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
 
-![TypeScript 44.6%, HTML 41.0%, Python 8.2%, Jupyter Notebook 2.3%, CSS 2.0%](assets/languages.svg)
-<!-- stats:end -->
+**// FRONTEND**
 
-## 🕹 Contribution arcade
+![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white)
+
+**// BACKEND_&_CLOUD**
+
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Flask](https://img.shields.io/badge/Flask-0d1117?style=for-the-badge&logo=flask&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-0d1117?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
+
+**// AUTOMATION_&_SELENIUM**
+
+![Selenium](https://img.shields.io/badge/Selenium-0d1117?style=for-the-badge&logo=selenium&logoColor=43B02A)
+![Playwright](https://img.shields.io/badge/Playwright-0d1117?style=for-the-badge&logo=playwright&logoColor=2EAD33)
+![Puppeteer](https://img.shields.io/badge/Puppeteer-0d1117?style=for-the-badge&logo=puppeteer&logoColor=40B5A4)
+![Apps Script](https://img.shields.io/badge/Apps_Script-0d1117?style=for-the-badge&logo=google&logoColor=34A853)
+
+**// AI_&_ML**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![OpenAI](https://img.shields.io/badge/OpenAI-0d1117?style=for-the-badge&logo=openai&logoColor=white)
+![Llama](https://img.shields.io/badge/Llama_3.1-0d1117?style=for-the-badge&logo=meta&logoColor=0866FF)
+
+![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=langchain&logoColor=00ffff)
+![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase)
+
+**// TOOLS**
+
+![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+---
+
+## 🕹 // CONTRIBUTION_ARCADE
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/z9mb83/z9mb83/output/pacman-contribution-graph-dark.svg">
@@ -87,4 +206,47 @@ Five brands share one inbox for email and WhatsApp replies. Staff can review dra
   <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/z9mb83/z9mb83/output/pacman-contribution-graph-dark.svg" width="100%">
 </picture>
 
-[Discuss a project](mailto:aryansingh070704@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aryanp070704140505/) · [Instagram](https://www.instagram.com/aryan.poonia.7.7.4/) · [Portfolio](https://z9mb83.github.io/portfolio/)
+</div>
+
+---
+
+## 📊 // SYSTEM_STATS
+
+<div align="center">
+
+<!-- stats:start -->
+**17 public repositories** · Top languages by code size, excluding forks
+
+![TypeScript 44.6%, HTML 41.0%, Python 8.2%, Jupyter Notebook 2.3%, CSS 2.0%](assets/languages.svg)
+<!-- stats:end -->
+
+<img src="https://streak-stats.demolab.com/?user=z9mb83&theme=midnight-purple&hide_border=true&background=0d1117&ring=ff00ff&fire=00ffff&currStreakLabel=c9d1d9" alt="streak" />
+
+
+</div>
+
+---
+
+## 📫 // CONNECT
+
+<div align="center">
+
+```
+> ESTABLISHING_UPLINK...
+> CHANNELS_AVAILABLE: 5
+> STATUS: OPEN_TO_COLLABS
+```
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ff00ff?style=for-the-badge&logo=googlechrome&logoColor=0d1117&labelColor=ff00ff&color=ff00ff)](https://z9mb83.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-00ffff?style=for-the-badge)](https://www.linkedin.com/in/aryanp070704140505/)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-ff00ff?style=for-the-badge&logo=instagram&logoColor=0d1117&labelColor=ff00ff&color=ff00ff)](https://www.instagram.com/aryan.poonia.7.7.4/)
+[![Email](https://img.shields.io/badge/EMAIL-00ffff?style=for-the-badge&logo=gmail&logoColor=0d1117&labelColor=00ffff&color=00ffff)](mailto:aryansingh070704@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-ff00ff?style=for-the-badge&logo=github&logoColor=0d1117&labelColor=ff00ff&color=ff00ff)](https://github.com/z9mb83)
+
+> **OPEN TO COLLABS, AUTOMATION WORK & FEEDBACK.**
+
+> Best way to reach me: email, LinkedIn DM, or open an issue on any repo.
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff00ff,50:161b22,100:0d1117&height=110&section=footer" width="100%" alt="footer" />
