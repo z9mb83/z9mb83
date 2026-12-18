@@ -215,9 +215,9 @@ Five brands share one inbox for email and WhatsApp replies. Staff can review dra
 <div align="center">
 
 <!-- stats:start -->
-**17 public repositories** · Top languages by code size, excluding forks
+**18 public repositories** · Top languages by code size, excluding forks
 
-![TypeScript 44.6%, HTML 41.0%, Python 8.2%, Jupyter Notebook 2.3%, CSS 2.0%](assets/languages.svg)
+![HTML 58.3%, TypeScript 31.3%, Python 5.7%, Jupyter Notebook 1.6%, JavaScript 1.6%](assets/languages.svg)
 <!-- stats:end -->
 
 <img src="https://streak-stats.demolab.com/?user=z9mb83&theme=midnight-purple&hide_border=true&background=0d1117&ring=ff00ff&fire=00ffff&currStreakLabel=c9d1d9" alt="streak" />
