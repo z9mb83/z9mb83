@@ -77,7 +77,7 @@ Open to **AI and automation roles, consulting and full-stack projects**.
 
 ### 🧠 INTELLIQ
 
-[![Try INTELLIQ live](https://img.shields.io/badge/%E2%96%B6_TRY_IT_LIVE-00ffff?style=flat-square&labelColor=0d1117)](https://intelliq-kohl.vercel.app/) [![INTELLIQ showcase](https://img.shields.io/badge/SHOWCASE-private_source-7c3aed?style=flat-square&labelColor=0d1117)](https://github.com/z9mb83/intelliq-showcase)　 Next.js · LangGraph · PostgreSQL · pgvector
+[![Try INTELLIQ live](https://img.shields.io/badge/%E2%96%B6_TRY_IT_LIVE-00ffff?style=flat-square)](https://intelliq-kohl.vercel.app/) [![INTELLIQ showcase](https://img.shields.io/badge/SHOWCASE-private_source-7c3aed?style=flat-square&labelColor=0d1117)](https://github.com/z9mb83/intelliq-showcase)　 Next.js · LangGraph · PostgreSQL · pgvector
 
 Ask a question about a spreadsheet or document and check the answer against the original rows or passages.
 
@@ -93,7 +93,7 @@ On internal evaluation sets, INTELLIQ produced **57 exact answers out of 60** nu
 
 ### 🏗 INDUS
 
-[![Try INDUS live](https://img.shields.io/badge/%E2%96%B6_TRY_IT_LIVE-00ffff?style=flat-square&labelColor=0d1117)](https://indus-seven.vercel.app/) [![INDUS source code](https://img.shields.io/badge/PUBLIC_CODE-00ffff?style=flat-square&labelColor=0d1117)](https://github.com/z9mb83/INDUS)　 TypeScript · Next.js · LangGraph · Groq
+[![Try INDUS live](https://img.shields.io/badge/%E2%96%B6_TRY_IT_LIVE-00ffff?style=flat-square)](https://indus-seven.vercel.app/) [![INDUS source code](https://img.shields.io/badge/PUBLIC_CODE-00ffff?style=flat-square)](https://github.com/z9mb83/INDUS)　 TypeScript · Next.js · LangGraph · Groq
 
 Describe a home, development or restaurant. INDUS turns the brief into spatial constraints, generates layouts and explains how each option scores.
 
@@ -107,7 +107,7 @@ Describe a home, development or restaurant. INDUS turns the brief into spatial c
 
 ### 📨 Automation Control Centre
 
-[![Automation dashboard sign-in](https://img.shields.io/badge/STAFF_LOGIN-00ffff?style=flat-square&labelColor=0d1117)](https://automation-dashboard-pi-ten.vercel.app/) [![Control Centre showcase](https://img.shields.io/badge/SHOWCASE-private_source-7c3aed?style=flat-square&labelColor=0d1117)](https://github.com/z9mb83/outreach-control-centre-showcase)　 Python · Next.js · Cloud Run · Apps Script
+[![Automation dashboard sign-in](https://img.shields.io/badge/STAFF_LOGIN-00ffff?style=flat-square)](https://automation-dashboard-pi-ten.vercel.app/) [![Control Centre showcase](https://img.shields.io/badge/SHOWCASE-private_source-7c3aed?style=flat-square&labelColor=0d1117)](https://github.com/z9mb83/outreach-control-centre-showcase)　 Python · Next.js · Cloud Run · Apps Script
 
 Five brands share one inbox for email and WhatsApp replies. Staff can review drafts, send approved batches and track costs. The system checks opt-outs and channel limits before sending.
 
