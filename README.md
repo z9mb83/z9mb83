@@ -5,10 +5,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:ff00ff&height=230&section=header&text=z9mb83&fontColor=00ffff&fontSize=84&fontAlignY=35&desc=BUILDING%20THINGS%20THAT%20FEEL%20GOOD%20TO%20USE&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="cyberpunk header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:ff00ff&height=230&section=header&text=z9mb83&fontColor=00ffff&fontSize=84&fontAlignY=35&desc=AI%20SYSTEMS%20%26%20AUTOMATION%20YOU%20CAN%20CHECK&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="cyberpunk header" />
 
 <a href="https://github.com/z9mb83">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFFF&center=true&vCenter=true&width=620&lines=SYSTEM+ONLINE%3A+full-stack+developer;JavaScript+%7C+TypeScript+%7C+Python;Selenium+%7C+Web+Automation+%7C+AI;Bots%2C+tools+%26+clean+UI;DARK+MODE+IS+THE+ONLY+MODE" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFFF&center=true&vCenter=true&width=620&lines=SYSTEM+ONLINE%3A+AI+%26+automation+engineer;Python+%7C+TypeScript+%7C+LangGraph;Agents+%7C+RAG+%7C+Evals;Email%2C+WhatsApp+%26+SMS+automation;DARK+MODE+IS+THE+ONLY+MODE" alt="typing" />
 </a>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00ff,50:7c3aed,100:00ffff&height=3&section=header" width="70%" alt="neon line" />
@@ -56,10 +56,10 @@ Open to **AI and automation roles, consulting and full-stack projects**.
 
 | | |
 |:--|:--|
-| **Languages** | JavaScript · TypeScript · Python |
-| **Style** | Automate the boring parts, ship small, keep the UI clean |
-| **Love** | Dark themes · keyboard shortcuts · tiny details · headless browsers |
-| **Always learning** | New frameworks · audio on the web · AI‑assisted tooling · CV / ML |
+| **Languages** | Python · TypeScript · JavaScript |
+| **Style** | Automate the boring parts, make every answer traceable, ship small |
+| **Love** | Dark themes · keyboard shortcuts · tiny details · good eval sets |
+| **Always learning** | Agent evaluation · retrieval quality · CV / ML · audio on the web |
 
 </details>
 
@@ -155,9 +155,18 @@ Five brands share one inbox for email and WhatsApp replies. Staff can review dra
 
 **// CORE_LANGUAGES**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+
+**// AI_&_ML**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![OpenAI](https://img.shields.io/badge/OpenAI-0d1117?style=for-the-badge&logo=openai&logoColor=white)
+![Llama](https://img.shields.io/badge/Llama_3.1-0d1117?style=for-the-badge&logo=meta&logoColor=0866FF)
+
+![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=langchain&logoColor=00ffff)
+![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase)
 
 **// FRONTEND**
 
@@ -171,21 +180,13 @@ Five brands share one inbox for email and WhatsApp replies. Staff can review dra
 ![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-0d1117?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
 
-**// AUTOMATION_&_SELENIUM**
+**// AUTOMATION_&_INTEGRATIONS**
 
 ![Selenium](https://img.shields.io/badge/Selenium-0d1117?style=for-the-badge&logo=selenium&logoColor=43B02A)
 ![Playwright](https://img.shields.io/badge/Playwright-0d1117?style=for-the-badge&logo=playwright&logoColor=2EAD33)
 ![Puppeteer](https://img.shields.io/badge/Puppeteer-0d1117?style=for-the-badge&logo=puppeteer&logoColor=40B5A4)
 ![Apps Script](https://img.shields.io/badge/Apps_Script-0d1117?style=for-the-badge&logo=google&logoColor=34A853)
-
-**// AI_&_ML**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
-![OpenAI](https://img.shields.io/badge/OpenAI-0d1117?style=for-the-badge&logo=openai&logoColor=white)
-![Llama](https://img.shields.io/badge/Llama_3.1-0d1117?style=for-the-badge&logo=meta&logoColor=0866FF)
-
-![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=langchain&logoColor=00ffff)
-![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase)
+![WhatsApp API](https://img.shields.io/badge/WhatsApp_API-0d1117?style=for-the-badge&logo=whatsapp&logoColor=25D366)
 
 **// TOOLS**
 
