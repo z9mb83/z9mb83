@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:ff00ff&height=230&section=header&text=z9mb83&fontColor=00ffff&fontSize=84&fontAlignY=35&desc=AI%20SYSTEMS%20%26%20AUTOMATION%20YOU%20CAN%20CHECK&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="cyberpunk header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:ff00ff&height=230&section=header&text=z9mb83&fontColor=00ffff&fontSize=84&fontAlignY=35&desc=AI%20SYSTEMS%20AND%20AUTOMATION%20YOU%20CAN%20CHECK&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="cyberpunk header" />
 
 <a href="https://github.com/z9mb83">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFFF&center=true&vCenter=true&width=620&lines=SYSTEM+ONLINE%3A+AI+%26+automation+engineer;Python+%7C+TypeScript+%7C+LangGraph;Agents+%7C+RAG+%7C+Evals;Email%2C+WhatsApp+%26+SMS+automation;DARK+MODE+IS+THE+ONLY+MODE" alt="typing" />
