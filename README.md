@@ -8,7 +8,11 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:ff00ff&height=230&section=header&text=z9mb83&fontColor=00ffff&fontSize=84&fontAlignY=35&desc=AI%20SYSTEMS%20AND%20AUTOMATION%20YOU%20CAN%20CHECK&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="cyberpunk header" />
 
 <a href="https://github.com/z9mb83">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFFF&center=true&vCenter=true&width=620&lines=SYSTEM+ONLINE%3A+AI+%26+automation+engineer;Python+%7C+TypeScript+%7C+LangGraph;Agents+%7C+RAG+%7C+Evals;Email%2C+WhatsApp+%26+SMS+automation;DARK+MODE+IS+THE+ONLY+MODE" alt="typing" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFFF&center=true&vCenter=true&width=620&lines=SYSTEM+ONLINE%3A+AI+%26+automation+engineer;Python+%7C+TypeScript+%7C+LangGraph;Agents+%7C+RAG+%7C+Evals;Email%2C+WhatsApp+%26+SMS+automation;DARK+MODE+IS+THE+ONLY+MODE">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=620&lines=SYSTEM+ONLINE%3A+AI+%26+automation+engineer;Python+%7C+TypeScript+%7C+LangGraph;Agents+%7C+RAG+%7C+Evals;Email%2C+WhatsApp+%26+SMS+automation;DARK+MODE+IS+THE+ONLY+MODE">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFFF&center=true&vCenter=true&width=620&lines=SYSTEM+ONLINE%3A+AI+%26+automation+engineer;Python+%7C+TypeScript+%7C+LangGraph;Agents+%7C+RAG+%7C+Evals;Email%2C+WhatsApp+%26+SMS+automation;DARK+MODE+IS+THE+ONLY+MODE" alt="typing" />
+  </picture>
 </a>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff00ff,50:7c3aed,100:00ffff&height=3&section=header" width="70%" alt="neon line" />
@@ -20,6 +24,14 @@
 <br/>
 
 [![Visit my portfolio](https://img.shields.io/badge/%E2%96%B6_VISIT_MY_PORTFOLIO-ff00ff?style=for-the-badge)](https://z9mb83.github.io/portfolio/) [![Resume](https://img.shields.io/badge/RESUME-7c3aed?style=for-the-badge)](RESUME.md)
+
+<table>
+<tr><td><code>// ROLE</code></td><td>AI &amp; automation engineer · Python, TypeScript, LangGraph, RAG</td></tr>
+<tr><td><code>// LOOKING_FOR</code></td><td>AI engineer, automation and agent roles · Mohali or remote in India</td></tr>
+<tr><td><code>// PROOF</code></td><td><b>57/60</b> exact numeric answers · <b>20/20</b> unsafe requests refused · outreach live for <b>5 brands</b></td></tr>
+<tr><td><code>// LIVE_NOW</code></td><td><a href="https://intelliq-kohl.vercel.app/">INTELLIQ</a> · <a href="https://indus-seven.vercel.app/">INDUS</a> · <a href="https://99s-dashboard.vercel.app/">99 Staffing</a> · <a href="https://eggitaria.pages.dev/">Eggitaria</a></td></tr>
+<tr><td><code>// REACH_ME</code></td><td><a href="mailto:aryansingh070704@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/aryanp070704140505/">LinkedIn</a> · <a href="https://z9mb83.github.io/portfolio/">Portfolio</a></td></tr>
+</table>
 
 </div>
 
@@ -240,13 +252,13 @@ A **local-first desktop app** that moves a project’s working environment to an
    └─ PDF, Word, CSV, Excel split by page and section; bad data flagged, never silently fixed
 ```
 
-| Measured | Result | Where |
-|:--|:--|:--|
-| Questions routed to the right agent | **119 / 125** | INTELLIQ |
-| Exact answers on numeric questions | **57 / 60** | INTELLIQ |
-| Unsafe or unanswerable requests refused | **20 / 20** | INTELLIQ |
-| End-to-end questions on a messy mixed corpus | **37 / 41** | INTELLIQ |
-| Candidate layouts solved and scored per plan | **300 → 3** | INDUS |
+| Measured | Result | Where | Run |
+|:--|:--|:--|:--|
+| Questions routed to the right agent | **119 / 125** | INTELLIQ | Dec 2026 |
+| Exact answers on numeric questions | **57 / 60** | INTELLIQ | Dec 2026 |
+| Unsafe or unanswerable requests refused | **20 / 20** | INTELLIQ | Dec 2026 |
+| End-to-end questions on a messy mixed corpus | **37 / 41** | INTELLIQ | Dec 2026 |
+| Candidate layouts solved and scored per plan | **300 → 3** | INDUS | every plan |
 
 <sub>Internal evaluation sets that prompts were tuned on, so they track progress on known examples. Everything runs on free tiers (Cloudflare Workers AI, Groq, OpenRouter, Ollama) behind fallback chains, with daily budgets and a rule-based fallback when no model answers.</sub>
 
