@@ -16,8 +16,6 @@
 <br/>
 
 ![Profile views](https://komarev.com/ghpvc/?username=z9mb83&color=ff00ff&style=flat-square&label=VIEWS)
-![Followers](https://img.shields.io/github/followers/z9mb83?style=flat-square&color=00ffff&labelColor=0d1117)
-![Stars](https://img.shields.io/github/stars/z9mb83?style=flat-square&color=00ffff&labelColor=0d1117&label=STARS)
 
 <br/>
 
@@ -66,7 +64,7 @@ Open to **AI and automation roles, consulting and full-stack projects**.
 <details>
 <summary><b>🎯 &nbsp;CURRENTLY</b></summary>
 
-**Learning roadmap** · Python for ML → U-Net lane segmentation → evaluating retrieval and agent routing on unseen questions.
+**Learning roadmap** · Evaluating retrieval and agent routing on unseen questions → LLM observability and cost tracking → deploying agents behind real business workflows.
 
 </details>
 
@@ -79,11 +77,9 @@ Open to **AI and automation roles, consulting and full-stack projects**.
 
 ### 🧠 INTELLIQ
 
-![Live · Private source](https://img.shields.io/badge/LIVE-private_source-7c3aed?style=flat-square)　 Next.js · LangGraph · PostgreSQL · pgvector
+[![Try INTELLIQ live](https://img.shields.io/badge/%E2%96%B6_TRY_IT_LIVE-00ffff?style=flat-square&labelColor=0d1117)](https://intelliq-kohl.vercel.app/) [![INTELLIQ showcase](https://img.shields.io/badge/SHOWCASE-private_source-7c3aed?style=flat-square&labelColor=0d1117)](https://github.com/z9mb83/intelliq-showcase)　 Next.js · LangGraph · PostgreSQL · pgvector
 
 Ask a question about a spreadsheet or document and check the answer against the original rows or passages.
-
-[![Illustrative sales question with a cited answer and regional comparison using fictional figures](assets/intelliq.svg)](https://github.com/z9mb83/intelliq-showcase#how-it-works)
 
 On internal evaluation sets, INTELLIQ produced **57 exact answers out of 60** numeric questions and rejected all 20 unsafe or unanswerable requests. It routed **119–121 of 125** questions correctly across two runs and passed **15 of 15** forecasting checks. I tuned prompts on these sets, so these scores measure progress on known examples.
 
@@ -97,11 +93,9 @@ On internal evaluation sets, INTELLIQ produced **57 exact answers out of 60** nu
 
 ### 🏗 INDUS
 
-![Live · Public code](https://img.shields.io/badge/LIVE-public_code-00ffff?style=flat-square)　 TypeScript · Next.js · LangGraph · Groq
+[![Try INDUS live](https://img.shields.io/badge/%E2%96%B6_TRY_IT_LIVE-00ffff?style=flat-square&labelColor=0d1117)](https://indus-seven.vercel.app/) [![INDUS source code](https://img.shields.io/badge/PUBLIC_CODE-00ffff?style=flat-square&labelColor=0d1117)](https://github.com/z9mb83/INDUS)　 TypeScript · Next.js · LangGraph · Groq
 
 Describe a home, development or restaurant. INDUS turns the brief into spatial constraints, generates layouts and explains how each option scores.
-
-[![Illustrative three-bedroom floor plan generated from a sample brief](assets/indus.svg)](https://indus-seven.vercel.app/)
 
 [Design a space](https://indus-seven.vercel.app/) · [Source](https://github.com/z9mb83/INDUS) · [How the solver works](https://github.com/z9mb83/INDUS#how-it-works)
 
@@ -113,11 +107,9 @@ Describe a home, development or restaurant. INDUS turns the brief into spatial c
 
 ### 📨 Automation Control Centre
 
-![Staff login · Private source](https://img.shields.io/badge/STAFF_LOGIN-private_source-7c3aed?style=flat-square)　 Python · Next.js · Cloud Run · Apps Script
+[![Automation dashboard sign-in](https://img.shields.io/badge/STAFF_LOGIN-00ffff?style=flat-square&labelColor=0d1117)](https://automation-dashboard-pi-ten.vercel.app/) [![Control Centre showcase](https://img.shields.io/badge/SHOWCASE-private_source-7c3aed?style=flat-square&labelColor=0d1117)](https://github.com/z9mb83/outreach-control-centre-showcase)　 Python · Next.js · Cloud Run · Apps Script
 
 Five brands share one inbox for email and WhatsApp replies. Staff can review drafts, send approved batches and track costs. The system checks opt-outs and channel limits before sending.
-
-[![Illustrative campaign dashboard with fictional queue, send and reply counts](assets/outreach.svg)](NOTES.md#outreach)
 
 [Public walkthrough](NOTES.md#outreach) · [Architecture](https://github.com/z9mb83/outreach-control-centre-showcase#how-it-works) · [Staff sign-in](https://automation-dashboard-pi-ten.vercel.app/)
 
@@ -142,8 +134,8 @@ Five brands share one inbox for email and WhatsApp replies. Staff can review dra
 
 - **Browser automation** · [Selenium and Flask toolkit](https://github.com/z9mb83/unlikeall)
 - **Private tools with public write-ups** · [Ad OCR to SMS](https://github.com/z9mb83/ad-ocr-sms-showcase) · [Instagram comment to DM](https://github.com/z9mb83/instagram-comment-to-dm-showcase) · [Caption generator](https://github.com/z9mb83/caption-generator-showcase)
-- **Music** · [music-bay](https://github.com/z9mb83/music-bay) · [beat-pro](https://github.com/z9mb83/beat-pro) · Haryanvi folk music generator in Tone.js (private)
-- **Experiments** · [VINCERA](https://github.com/z9mb83/VINCERA) · [2048](https://github.com/z9mb83/2048) · AI companion chat (private)
+- **Music** · [music-bay](https://github.com/z9mb83/music-bay) · Haryanvi folk music generator in Tone.js (private)
+- **Experiments** · [VINCERA](https://github.com/z9mb83/VINCERA) · AI companion chat (private)
 
 </details>
 
@@ -183,8 +175,6 @@ Five brands share one inbox for email and WhatsApp replies. Staff can review dra
 **// AUTOMATION_&_INTEGRATIONS**
 
 ![Selenium](https://img.shields.io/badge/Selenium-0d1117?style=for-the-badge&logo=selenium&logoColor=43B02A)
-![Playwright](https://img.shields.io/badge/Playwright-0d1117?style=for-the-badge&logo=playwright&logoColor=2EAD33)
-![Puppeteer](https://img.shields.io/badge/Puppeteer-0d1117?style=for-the-badge&logo=puppeteer&logoColor=40B5A4)
 ![Apps Script](https://img.shields.io/badge/Apps_Script-0d1117?style=for-the-badge&logo=google&logoColor=34A853)
 ![WhatsApp API](https://img.shields.io/badge/WhatsApp_API-0d1117?style=for-the-badge&logo=whatsapp&logoColor=25D366)
 
@@ -216,13 +206,12 @@ Five brands share one inbox for email and WhatsApp replies. Staff can review dra
 <div align="center">
 
 <!-- stats:start -->
-**18 public repositories** · Top languages by code size, excluding forks
+**18 public repositories** · Top languages by code size, excluding forks and personal pages
 
-![HTML 58.3%, TypeScript 31.3%, Python 5.7%, Jupyter Notebook 1.6%, JavaScript 1.6%](assets/languages.svg)
+![TypeScript 73.7%, Python 13.3%, Jupyter Notebook 3.8%, CSS 3.7%, JavaScript 3.1%](assets/languages.svg)
 <!-- stats:end -->
 
 <img src="https://streak-stats.demolab.com/?user=z9mb83&theme=midnight-purple&hide_border=true&background=0d1117&ring=ff00ff&fire=00ffff&currStreakLabel=c9d1d9" alt="streak" />
-
 
 </div>
 

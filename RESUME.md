@@ -1,8 +1,8 @@
 # Aryan
 
-**AI, automation and full-stack development**
+**AI & automation engineer · LangGraph, RAG, Python**
 
-[Email](mailto:aryansingh070704@gmail.com) · [GitHub](https://github.com/z9mb83) · [Portfolio](https://z9mb83.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/aryanp070704140505/) · [Download Markdown](https://raw.githubusercontent.com/z9mb83/z9mb83/main/RESUME.md)
+[Email](mailto:aryansingh070704@gmail.com) · [GitHub](https://github.com/z9mb83) · [Portfolio](https://z9mb83.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/aryanp070704140505/)
 
 ## Experience
 
@@ -32,7 +32,7 @@ Cleaned weather observations and built a rainfall forecasting model.
 
 ## Skills
 
-Python, TypeScript, JavaScript, React, Next.js, Flask, PostgreSQL, PyTorch, LangGraph, Selenium, Playwright, Apps Script and Google Cloud Run.
+Python, TypeScript, JavaScript, LangGraph, RAG and hybrid search, pgvector, PyTorch, OpenAI and Gemini APIs, React, Next.js, Flask, PostgreSQL, Supabase, Apps Script, Meta WhatsApp API, Selenium and Google Cloud Run.
 
 ## Education
 

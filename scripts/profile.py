@@ -14,6 +14,8 @@ from html import escape
 
 owner = 'z9mb83'
 readme = Path('README.md')
+# Personal pages that are not engineering work; left out of the language chart.
+personal = {'for-mansi', 'to-mansi-sharma'}
 
 
 def fetch(url, api=False):
@@ -46,7 +48,7 @@ def stats():
         page += 1
     if not any(r['name'] == owner for r in repos):
         raise ValueError('Incomplete public repository data')
-    originals = [r for r in repos if not r['fork']]
+    originals = [r for r in repos if not r['fork'] and r['name'] not in personal]
     languages = Counter()
     for repo in originals:
         languages.update(fetch(repo['languages_url'], True))
@@ -72,7 +74,7 @@ def stats():
                   f'<text x="874" y="{y+18}" text-anchor="end">{percent:.1f}%</text>']
     chart.append('</g></svg>')
     Path('assets/languages.svg').write_text('\n'.join(chart)+'\n', encoding='utf8')
-    lines = [summary + ' · Top languages by code size, excluding forks', '',
+    lines = [summary + ' · Top languages by code size, excluding forks and personal pages', '',
              f'![{", ".join(labels)}](assets/languages.svg)']
     text = readme.read_text(encoding='utf8')
     before, rest = text.split('<!-- stats:start -->')
