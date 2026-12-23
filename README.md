@@ -500,7 +500,7 @@ A **local-first desktop app** that moves a project’s working environment to an
 <!-- stats:start -->
 **18 public repositories** · Top languages by code size, excluding forks and personal pages
 
-![TypeScript 73.8%, Python 13.3%, Jupyter Notebook 3.8%, CSS 3.7%, JavaScript 3.1%](assets/languages.svg)
+![TypeScript 74.0%, Python 13.1%, Jupyter Notebook 3.7%, CSS 3.7%, JavaScript 3.0%](assets/languages.svg)
 <!-- stats:end -->
 
 <img src="https://streak-stats.demolab.com/?user=z9mb83&theme=midnight-purple&hide_border=true&background=0d1117&ring=ff00ff&fire=00ffff&currStreakLabel=c9d1d9" alt="streak" />
