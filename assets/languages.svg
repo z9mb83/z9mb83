@@ -3,22 +3,22 @@
 <g font-family="Consolas,DejaVu Sans Mono,monospace" font-size="24" fill="#eef2ff">
 <text x="24" y="44">TypeScript</text>
 <rect x="278" y="26" width="480" height="16" rx="8" fill="#282744"/>
-<rect x="278" y="26" width="373.94" height="16" rx="8" fill="#54efff"/>
-<text x="874" y="44" text-anchor="end">77.9%</text>
+<rect x="278" y="26" width="379.88" height="16" rx="8" fill="#54efff"/>
+<text x="874" y="44" text-anchor="end">79.1%</text>
 <text x="24" y="86">Python</text>
 <rect x="278" y="68" width="480" height="16" rx="8" fill="#282744"/>
-<rect x="278" y="68" width="53.55" height="16" rx="8" fill="#ff70bb"/>
-<text x="874" y="86" text-anchor="end">11.2%</text>
+<rect x="278" y="68" width="50.55" height="16" rx="8" fill="#ff70bb"/>
+<text x="874" y="86" text-anchor="end">10.5%</text>
 <text x="24" y="128">Jupyter Notebook</text>
 <rect x="278" y="110" width="480" height="16" rx="8" fill="#282744"/>
-<rect x="278" y="110" width="15.26" height="16" rx="8" fill="#ab97ff"/>
-<text x="874" y="128" text-anchor="end">3.2%</text>
+<rect x="278" y="110" width="14.41" height="16" rx="8" fill="#ab97ff"/>
+<text x="874" y="128" text-anchor="end">3.0%</text>
 <text x="24" y="170">CSS</text>
 <rect x="278" y="152" width="480" height="16" rx="8" fill="#282744"/>
-<rect x="278" y="152" width="15.19" height="16" rx="8" fill="#fdd88c"/>
-<text x="874" y="170" text-anchor="end">3.2%</text>
+<rect x="278" y="152" width="14.34" height="16" rx="8" fill="#fdd88c"/>
+<text x="874" y="170" text-anchor="end">3.0%</text>
 <text x="24" y="212">JavaScript</text>
 <rect x="278" y="194" width="480" height="16" rx="8" fill="#282744"/>
-<rect x="278" y="194" width="12.31" height="16" rx="8" fill="#75efc4"/>
-<text x="874" y="212" text-anchor="end">2.6%</text>
+<rect x="278" y="194" width="11.62" height="16" rx="8" fill="#75efc4"/>
+<text x="874" y="212" text-anchor="end">2.4%</text>
 </g></svg>
